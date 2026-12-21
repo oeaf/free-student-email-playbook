@@ -20,3 +20,7 @@
 
 - 本仓库仅作方法记录归档，不构成操作建议。
 - 相关收录：解除验证技巧见 oeaf/verification-unblock-playbook；羊毛情报见 oeaf/yangmao-playbook。
+
+## 更多渠道
+
+- [11 个免费 .edu 教育邮箱与接码渠道](2026-12-21-free-edu-email-channels.md)（2026-12-21 归档，源自 @qgwmz）：7 所美国社区大学官方渠道 + 4 个临时接码/自建域名工具，未实测，边界说明见文件内。
