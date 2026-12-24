@@ -24,3 +24,4 @@
 ## 更多渠道
 
 - [11 个免费 .edu 教育邮箱与接码渠道](2026-12-21-free-edu-email-channels.md)（2026-12-21 归档，源自 @qgwmz）：7 所美国社区大学官方渠道 + 4 个临时接码/自建域名工具，未实测，边界说明见文件内。
+- [West Valley College 非学分课程申请 .edu 邮箱](2026-12-24-west-valley-college.md)（2026-12-24 归档，源自 @Ihaveafriend0）：加州 West Valley College 免学费非学分课程申请入口与步骤，未实测；官方资格要求目前居住在加州，与原帖「不用验州内身份」说法有出入，详见文件内。
